@@ -1,0 +1,29 @@
+*{  margin: 0;
+    padding: 0;
+}
+.flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+}
+.container{
+    width: 60vw;
+    height: 60vh;
+    flex-direction: column;
+    gap: 2rem;
+    background-color: bisque;
+    border: 2px solid brown;
+    border-radius: 20rem;
+}
+.data{
+    display: flex;
+    flex-direction: column;
+}
+.dataall{
+    display: flex;
+    gap: 2rem;
+}

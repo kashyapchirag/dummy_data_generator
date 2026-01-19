@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+    
+</head>
+<body class="flex">
+    <div class="container flex">
+        <form action="/press" method="post">
+            <button style="background-color: antiquewhite; border: 2px solid rgb(158, 96, 15); border-radius: 2rem; padding: 10px;" type="submit">press</button>
+        </form>
+
+        <div class="dataall">
+            <% data.forEach(element => {%>
+                <div class="data">
+                    <div>
+                        <%= element.name %>
+                    </div>
+                    <div>
+                        <%= element.city %>
+                    </div>
+
+                </div>
+
+            <%}); %>
+        </div>
+
+    </div>
+    
+</body>
+</html>
